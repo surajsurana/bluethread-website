@@ -340,7 +340,7 @@
     },
     {
       "id": "2026-12/06-routine-runs-money-waits",
-      "scheduled_at": "2026-12-14T09:30:00+05:30",
+      "scheduled_at": "2026-12-15T09:30:00+05:30",
       "images": [
         "social/2026-12/06-routine-runs-money-waits/01.jpg"
       ],
@@ -353,13 +353,13 @@
       "ig_media_id": null,
       "container_id": null,
       "posted_at": null,
-      "error": "Instagram API POST 17841457954563259/media -> HTTP 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AN37Hvj_a7zADzTtz7ZFRJC\"}}",
-      "approval_hash": "e7e5cefb2327fb7013bcd286965aef35ec47ff90e80bd20951297e7189620ae8",
+      "error": null,
+      "approval_hash": "c9fda647dc3bb97dc23a75a74551f7d7458dae9c368f2c8041ca2227cfc76d5a",
       "approved_at": "2026-11-13T05:29:47+00:00"
     },
     {
       "id": "2026-12/07-ai-sales-intelligence-labels",
-      "scheduled_at": "2026-12-16T09:30:00+05:30",
+      "scheduled_at": "2026-12-17T09:30:00+05:30",
       "images": [
         "social/2026-12/07-ai-sales-intelligence-labels/01.jpg",
         "social/2026-12/07-ai-sales-intelligence-labels/02.jpg",
@@ -379,12 +379,12 @@
       "container_id": null,
       "posted_at": null,
       "error": null,
-      "approval_hash": "7b577a6eb78f98003ebb443460d137bd7c85d39ff744c6773cca17109ed9c01e",
+      "approval_hash": "fd95477aaeae3186161c870b16e9a9cbb995a2ac774c759fef9f37833cffd196",
       "approved_at": "2026-11-13T05:29:47+00:00"
     },
     {
       "id": "2026-12/08-write-it-down-first",
-      "scheduled_at": "2026-12-18T09:30:00+05:30",
+      "scheduled_at": "2026-12-19T09:30:00+05:30",
       "images": [
         "social/2026-12/08-write-it-down-first/01.jpg",
         "social/2026-12/08-write-it-down-first/02.jpg",
@@ -406,12 +406,12 @@
       "container_id": null,
       "posted_at": null,
       "error": null,
-      "approval_hash": "42659795dec56d6dab1b53e4e45187990ed308663ad0d2a9036076b4ff68b8f4",
+      "approval_hash": "b3374afed25cad55412f023cc6dc589dfaba18a16632e10339ce624c8f36992c",
       "approved_at": "2026-11-13T05:29:47+00:00"
     },
     {
       "id": "2026-12/09-ai-agents-log",
-      "scheduled_at": "2026-12-21T09:30:00+05:30",
+      "scheduled_at": "2026-12-22T09:30:00+05:30",
       "images": [
         "social/2026-12/09-ai-agents-log/01.jpg",
         "social/2026-12/09-ai-agents-log/02.jpg",
@@ -429,12 +429,12 @@
       "container_id": null,
       "posted_at": null,
       "error": null,
-      "approval_hash": "402649c67c664ea224b7830e7243cf4792532d8c6822f80f773205a54083a0ac",
+      "approval_hash": "ff8a6aea519dcf6536448d52ac6054a202d3bb583d5668b676bb74194dc1711c",
       "approved_at": "2026-11-13T05:29:47+00:00"
     },
     {
       "id": "2026-12/10-the-written-plan",
-      "scheduled_at": "2026-12-23T09:30:00+05:30",
+      "scheduled_at": "2026-12-24T09:30:00+05:30",
       "images": [
         "social/2026-12/10-the-written-plan/01.jpg",
         "social/2026-12/10-the-written-plan/02.jpg",
@@ -454,12 +454,12 @@
       "container_id": null,
       "posted_at": null,
       "error": null,
-      "approval_hash": "1a028ef5357974a546bc5cf3de3d4c26bbba6a1b3cb4f52598d2da3891517ea6",
+      "approval_hash": "aff62efbf41e17d55254f6f0ada8056a076936e37105846fbf9e36a0004e3fa0",
       "approved_at": "2026-11-13T05:29:47+00:00"
     },
     {
       "id": "2026-12/11-one-record",
-      "scheduled_at": "2026-12-28T09:30:00+05:30",
+      "scheduled_at": "2026-12-29T09:30:00+05:30",
       "images": [
         "social/2026-12/11-one-record/01.jpg"
       ],
@@ -473,12 +473,12 @@
       "container_id": null,
       "posted_at": null,
       "error": null,
-      "approval_hash": "989970c1bbd37c3c68631e74a5eb7ccc36e02c0284cdb8283182005464fe674d",
+      "approval_hash": "09cb25f58d68d4ce38b2218e37e57e31c8619723b0c25128c76313af885b5a7f",
       "approved_at": "2026-11-13T05:29:47+00:00"
     },
     {
       "id": "2026-12/12-two-industries",
-      "scheduled_at": "2026-12-30T09:30:00+05:30",
+      "scheduled_at": "2026-12-31T09:30:00+05:30",
       "images": [
         "social/2026-12/12-two-industries/01.jpg",
         "social/2026-12/12-two-industries/02.jpg",
@@ -498,7 +498,7 @@
       "container_id": null,
       "posted_at": null,
       "error": null,
-      "approval_hash": "38bfe380e47c78429cc4e695e22b1ce8dfac8e2b7076bd09f806d831eb79a67c",
+      "approval_hash": "9fb3cc7a0241dad0389085a536848159fef51c859ec14491c96dd341aa017f9b",
       "approved_at": "2026-11-13T05:29:47+00:00"
     }
   ],
@@ -516,6 +516,19 @@
         "2026-11/07-ai-agents",
         "2026-11/08-ai-meta-ads",
         "2026-11/09-systems-built"
+      ]
+    },
+    {
+      "at": "2026-12-14T20:42:02+00:00",
+      "days": 1,
+      "posts": [
+        "2026-12/06-routine-runs-money-waits",
+        "2026-12/07-ai-sales-intelligence-labels",
+        "2026-12/08-write-it-down-first",
+        "2026-12/09-ai-agents-log",
+        "2026-12/10-the-written-plan",
+        "2026-12/11-one-record",
+        "2026-12/12-two-industries"
       ]
     }
   ]
