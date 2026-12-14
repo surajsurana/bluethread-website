@@ -353,7 +353,7 @@
       "ig_media_id": null,
       "container_id": null,
       "posted_at": null,
-      "error": "Instagram API POST 17841457954563259/media -> HTTP 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AZ6Xw0kdy47ShrQOchKPJq3\"}}",
+      "error": "Instagram API POST 17841457954563259/media -> HTTP 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AN37Hvj_a7zADzTtz7ZFRJC\"}}",
       "approval_hash": "e7e5cefb2327fb7013bcd286965aef35ec47ff90e80bd20951297e7189620ae8",
       "approved_at": "2026-11-13T05:29:47+00:00"
     },
